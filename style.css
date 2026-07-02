@@ -101,13 +101,6 @@ header[role="banner"] {
 
 .hero-wrapper {
     order: 2;
-}
-
-.header-hero {
-    order: 1;
-}
-
-.hero-wrapper {
     width: 100%;
     padding: 8px 0 20px;
 }
@@ -169,6 +162,7 @@ header[role="banner"] {
 }
 
 .header-hero {
+    order: 1;
     max-width: 1100px;
     width: 100%;
     margin: 0 auto;
@@ -425,11 +419,6 @@ header[role="banner"] {
     border-radius: 8px;
     background-color: transparent;
 }
-.titulo-sobre-nos {
-    display: grid;
-    gap: 12px;
-    color: #104688;
-}
 #inicio {
     background-image:
         linear-gradient(90deg, rgba(255, 255, 255, 0) 58%, rgba(227, 193, 193, 0.8) 64%, rgba(22, 101, 174, 0.92) 100%),
@@ -511,15 +500,6 @@ header[role="banner"] {
         margin: 0 0 0 auto;
 }
 
-/* Controla o tamanho do banner de logótipos das marcas */
-.img-marcas { 
-  width: 300px; 
-  height: 300px; 
-  max-width: 1140px; /* Garante que a imagem não estica além do tamanho real */
-  border-radius: 14px; 
-  object-fit: contain;
-}
-
 /* Afasta o bloco do botão do conteúdo superior */
 .caixa-acoes {
     margin-top: clamp(18px, 3vw, 42px);
@@ -560,7 +540,7 @@ header[role="banner"] {
 }
 
 /* Estilização do botão Pedir Orçamento */
-.Orçamento {
+.orcamento {
     display: inline-block;
     padding: 14px 32px;
     border: none;
@@ -578,7 +558,7 @@ header[role="banner"] {
     overflow: hidden;
 }
 
-.Orçamento::before {
+.orcamento::before {
     content: "";
     position: absolute;
     top: 50%;
@@ -591,23 +571,23 @@ header[role="banner"] {
     transition: width 0.6s, height 0.6s;
 }
 
-.Orçamento:hover {
+.orcamento:hover {
     background: linear-gradient(135deg, #0a4a78 0%, #083a5e 100%);
     transform: translateY(-2px);
     box-shadow: 0 12px 28px rgba(11, 95, 149, 0.4);
 }
 
-.Orçamento:hover::before {
+.orcamento:hover::before {
     width: 300px;
     height: 300px;
 }
 
-.Orçamento:active {
+.orcamento:active {
     transform: translateY(0);
     box-shadow: 0 4px 12px rgba(11, 95, 149, 0.3);
 }
 
-.Orçamento:focus-visible {
+.orcamento:focus-visible {
     outline: 3px solid #0b5f95;
     outline-offset: 3px;
 }
@@ -777,6 +757,27 @@ header[role="banner"] {
     color: white;
 }
 
+#form-feedback {
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: none;
+}
+
+#form-feedback.sucesso {
+    display: block;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+#form-feedback.erro {
+    display: block;
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
 #rodape {
     max-width: 1100px;
     margin: 30px auto 0;
@@ -925,6 +926,44 @@ textarea:focus-visible {
 
     .caixa-acoes {
         width: min(56%, 520px);
+    }
+}
+
+@media (max-width: 768px) {
+    .header-hero {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "titulos"
+            "foto"
+            "nav";
+        padding: 16px;
+    }
+
+    .header-hero figure {
+        justify-self: start;
+    }
+
+    #sobre article {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .sobre-coluna-textos {
+        margin-top: 0;
+        gap: 20px;
+    }
+
+    .sobre-galeria {
+        margin-top: 16px;
+        max-width: 100%;
+    }
+
+    .hero-header {
+        width: min(80%, 500px);
+    }
+
+    .caixa-acoes {
+        width: min(80%, 520px);
     }
 }
 

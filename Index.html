@@ -1,10 +1,54 @@
 <!DOCTYPE html>
-<html lang="PT-PT">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="JSantos Climatização — instalação, reparação e manutenção de ar condicionado em Lisboa. Atendimento de emergência 24h. Orçamento grátis!">
+    <meta name="keywords" content="ar condicionado, climatização, instalação, manutenção, reparação, Lisboa, Portugal, JSantos">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jsantosclimatizacao.pt/">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jsantosclimatizacao.pt/">
+    <meta property="og:title" content="JSantos Climatização — Especialistas em Ar Condicionado">
+    <meta property="og:description" content="Instalação, reparação e manutenção de ar condicionado em Lisboa. Atendimento de emergência 24h. Orçamento grátis!">
+    <meta property="og:image" content="https://jsantosclimatizacao.pt/imagens-HP/logo-JSantos.jpg">
+    <meta property="og:locale" content="pt_PT">
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0b5f95">
+
     <link rel="stylesheet" href="style.css">
-    <title>JSantos Climatização</title>
+    <title>JSantos Climatização — Especialistas em Ar Condicionado em Lisboa</title>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HVACBusiness",
+      "name": "JSantos Climatização",
+      "url": "https://jsantosclimatizacao.pt",
+      "telephone": "+351913774786",
+      "email": "contacto@jsantosclimatizacao.pt",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua da Climatização, 123",
+        "addressLocality": "Lisboa",
+        "addressCountry": "PT"
+      },
+      "openingHours": ["Mo-Sa 08:00-20:00"],
+      "priceRange": "€€",
+      "description": "Instalação, reparação e manutenção de ar condicionado em Lisboa. Atendimento de emergência 24 horas.",
+      "sameAs": [
+        "https://www.facebook.com/jsantosclimatizacao",
+        "https://www.instagram.com/jsantosclimatizacao"
+      ]
+    }
+    </script>
 </head>
 <body>
     <a class="skip-link" href="#conteudo-principal">Saltar para o conteúdo principal</a>
@@ -121,12 +165,12 @@
                 <header class="hero-header">
                     <h3>Orçamento Gratis!</h3>
                     <p>Ajude-nos a melhorar o seu conforto!</p>
-                 <button class="Orçamento" aria-label="Pedir Orçamento">Pedir Orçamento</button>               
+                 <button class="orcamento" id="btn-orcamento" aria-label="Pedir Orçamento — ir para o formulário de contacto">Pedir Orçamento</button>               
                                 
                 </header>
                 <div class="caixa-acoes">
                     <!-- Botão principal de conversão (Exemplo com link direto para o WhatsApp) -->
-                    <a href="https://wa.me" class="btn-emergencia" target="_blank" rel="noopener noreferrer" aria-label="Ligar para o Atendimento de Emergência 24 horas via WhatsApp">
+                    <a href="https://wa.me/351913774786" class="btn-emergencia" target="_blank" rel="noopener noreferrer" aria-label="Contactar Atendimento de Emergência 24 horas via WhatsApp">
                         Atendimento de Emergência 24h
                     </a>
                 </div>
@@ -171,7 +215,7 @@
 
         <section id="contactos" aria-labelledby="titulo-contactos">
             <h2 id="titulo-contactos">Contacte-nos</h2>
-            <form action="#" method="post" aria-label="Formulário de contacto">
+            <form id="contacto-form" action="#" method="post" aria-label="Formulário de contacto" novalidate>
                 <label for="nome">Nome</label>
                 <input type="text" id="nome" name="nome" placeholder="Digite o seu nome" autocomplete="name" required>
 
@@ -181,6 +225,8 @@
                 <label for="mensagem">Mensagem</label>
                 <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva a sua mensagem" aria-describedby="ajuda-mensagem" required></textarea>
                 <small id="ajuda-mensagem">Descreva brevemente o seu pedido para respondermos mais rápido.</small>
+
+                <div id="form-feedback" role="status" aria-live="polite"></div>
 
                 <button type="submit">Enviar Mensagem</button>
             </form>
@@ -207,7 +253,7 @@
             <ul>
                 <li><a href="#" aria-label="Visitar Facebook da JSantos Climatização">Facebook</a></li>
                 <li><a href="#" aria-label="Visitar Instagram da JSantos Climatização">Instagram</a></li>
-                <li><a href="#" aria-label="Contactar via WhatsApp">WhatsApp</a></li>
+                <li><a href="https://wa.me/351913774786" target="_blank" rel="noopener noreferrer" aria-label="Contactar JSantos Climatização via WhatsApp">WhatsApp</a></li>
             </ul>
         </div>
 
@@ -218,5 +264,7 @@
             <p>&copy; 2026 JSantos Climatização. Todos os direitos reservados.</p>
         </div>
     </footer>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,22 @@
+{
+  "name": "JSantos Climatização",
+  "short_name": "JSantos",
+  "description": "Instalação, reparação e manutenção de ar condicionado em Lisboa. Atendimento de emergência 24h.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f8fc",
+  "theme_color": "#0b5f95",
+  "lang": "pt-PT",
+  "icons": [
+    {
+      "src": "imagens-HP/logo-JSantos.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "imagens-HP/logo-JSantos.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

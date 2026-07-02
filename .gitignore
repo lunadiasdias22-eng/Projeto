@@ -1,0 +1,27 @@
+# Ignorar dependências e ficheiros de sistema
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+
+# Ficheiros de ambiente local
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Ficheiros de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ficheiros de build
+*.min.js
+*.min.css
+
+# Temporários
+/tmp/
