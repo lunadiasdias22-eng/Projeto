@@ -22,7 +22,7 @@ html {
 
 body {
     background-color: var(--cor-fundo);
-    background-image: url("imagens-HP/background-deserto-gelo.webp");
+    background-image: url("imagens-HP/background-deserto-gelo.svg");
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
@@ -56,7 +56,7 @@ h6 {
 }
 
 /* Estilização criativa para h5 e h6 da seção Sobre Nós */
-#Sobre-nos h5 {
+#sobre-nos h5 {
     font-size: 1.4rem;
     color: var(--cor-primaria);
     margin-top: 24px;
@@ -66,7 +66,7 @@ h6 {
     letter-spacing: 0.05em;
 }
 
-#Sobre-nos h6 {
+#sobre-nos h6 {
     font-size: 1rem;
     color: var(--cor-texto-suave);
     font-weight: 600;
@@ -122,7 +122,7 @@ header[role="banner"] {
     margin: 0 auto;
     background-image:
         linear-gradient(rgba(230, 241, 251, 0.18), rgba(247, 251, 255, 0.18)),
-        url("imagens-HP/background-frio-&-calor.avif");
+        url("imagens-HP/background-frio-calor.svg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -174,7 +174,7 @@ header[role="banner"] {
     margin: 0 auto;
     background-image:
         linear-gradient(rgba(11, 57, 92, 0.78), rgba(11, 57, 92, 0.78)),
-        url("imagens-HP/homem-instalação.jpeg");
+        url("imagens-HP/homem-instalacao.svg");
     background-size: contain;
     background-position: right center;
     background-repeat: no-repeat;
@@ -327,15 +327,14 @@ header[role="banner"] {
     }
 }
 
-
 #sobre,
 #inicio,
-#hero,
 .destaques,
 #servicos,
 #beneficios,
 #tabela-servicos,
-#contactos {
+#contactos,
+#sobre-nos {
     margin: 0;
     max-width: 100%;
     background-color: transparent;
@@ -358,6 +357,7 @@ header[role="banner"] {
 #beneficios h2,
 #tabela-servicos h2,
 #contactos h2,
+#sobre-nos h2,
 .destaques h2 {
     color: #132133;
 }
@@ -425,16 +425,11 @@ header[role="banner"] {
     border-radius: 8px;
     background-color: transparent;
 }
-.titulo-sobre-nos {
-    display: grid;
-    gap: 12px;
-    color: #104688;
-}
 #inicio {
     background-image:
         linear-gradient(90deg, rgba(255, 255, 255, 0) 58%, rgba(227, 193, 193, 0.8) 64%, rgba(22, 101, 174, 0.92) 100%),
         linear-gradient(rgba(255, 255, 255, 0.14), rgba(248, 124, 124, 0.14)),
-        url("imagens-HP/marcas-ar-condicionado.jpeg");
+        url("imagens-HP/marcas-ar-condicionado.svg");
     background-size: 100% 100%, 100% 100%, 100% 100%;
     background-position: left, center, left center;
     background-repeat: no-repeat;
@@ -511,15 +506,6 @@ header[role="banner"] {
         margin: 0 0 0 auto;
 }
 
-/* Controla o tamanho do banner de logótipos das marcas */
-.img-marcas { 
-  width: 300px; 
-  height: 300px; 
-  max-width: 1140px; /* Garante que a imagem não estica além do tamanho real */
-  border-radius: 14px; 
-  object-fit: contain;
-}
-
 /* Afasta o bloco do botão do conteúdo superior */
 .caixa-acoes {
     margin-top: clamp(18px, 3vw, 42px);
@@ -559,9 +545,10 @@ header[role="banner"] {
     outline-offset: 2px;
 }
 
-/* Estilização do botão Pedir Orçamento */
+/* Estilização do botão Pedir Orçamento (link estilizado como botão) */
 .Orçamento {
     display: inline-block;
+    text-decoration: none;
     padding: 14px 32px;
     border: none;
     border-radius: 10px;
@@ -994,7 +981,7 @@ textarea:focus-visible {
         background-image:
             linear-gradient(180deg, rgba(255, 255, 255, 0.02) 45%, rgba(255, 255, 255, 0.84) 55%, rgba(255, 255, 255, 0.94) 100%),
             linear-gradient(rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.14)),
-            url("imagens-HP/marcas-ar-condicionado.jpeg");
+            url("imagens-HP/marcas-ar-condicionado.svg");
         background-size: 100% 100%, 100% 100%, 100% 100%;
         background-position: center, center, top center;
         min-height: 180px;
@@ -1042,3 +1029,50 @@ textarea:focus-visible {
         background-color: rgba(15, 46, 71, 0.3);
     }
 }
+
+/* =====================================================
+   Navegação activa
+   ===================================================== */
+.header-hero nav a.nav-activo {
+    background: rgba(255, 255, 255, 0.45);
+    color: #ffffff;
+}
+
+/* =====================================================
+   Animação de entrada ao fazer scroll
+   ===================================================== */
+.anim-entrada {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.anim-entrada.visivel {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =====================================================
+   Mensagens de feedback do formulário
+   ===================================================== */
+.form-msg {
+    margin-top: 12px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.form-msg--sucesso {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+}
+
+.form-msg--erro {
+    background-color: #ffebee;
+    color: #b71c1c;
+    border: 1px solid #ef9a9a;
+}
+
+/* Links no rodapé — já estilizados acima, entradas de contacto adicionadas no HTML */

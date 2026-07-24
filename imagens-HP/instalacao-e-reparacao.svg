@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="roomGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f0f7"/>
+      <stop offset="100%" stop-color="#cddce9"/>
+    </linearGradient>
+    <linearGradient id="acUnit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0f4f8"/>
+      <stop offset="100%" stop-color="#d8e6f2"/>
+    </linearGradient>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dae6f2"/>
+      <stop offset="100%" stop-color="#b8cfe4"/>
+    </linearGradient>
+  </defs>
+  <!-- Room background -->
+  <rect width="800" height="560" fill="url(#roomGrad)"/>
+  <!-- Wall -->
+  <rect x="0" y="0" width="800" height="280" fill="url(#wallGrad)"/>
+  <!-- Floor -->
+  <rect x="0" y="460" width="800" height="100" fill="#b8a898"/>
+  <!-- Skirting board -->
+  <rect x="0" y="455" width="800" height="12" fill="#9e8878"/>
+  <!-- AC unit on wall -->
+  <rect x="200" y="60" width="280" height="130" rx="12" fill="url(#acUnit)" stroke="#b0c8e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="212" y="72" width="256" height="80" rx="6" fill="#daeaf6"/>
+  <!-- AC grille lines -->
+  <line x1="215" y1="162" x2="478" y2="162" stroke="#b0c8e0" stroke-width="1.5"/>
+  <line x1="215" y1="172" x2="478" y2="172" stroke="#b0c8e0" stroke-width="1.5"/>
+  <line x1="215" y1="182" x2="478" y2="182" stroke="#b0c8e0" stroke-width="1.5"/>
+  <!-- Status LED -->
+  <circle cx="460" cy="90" r="7" fill="#4caf50" opacity="0.9"/>
+  <circle cx="460" cy="90" r="5" fill="#81c784" opacity="0.7"/>
+  <!-- AC model text -->
+  <text x="340" y="118" text-anchor="middle" font-family="Arial" font-size="14" fill="#5a7a96" font-weight="600">JSantos AC-2000</text>
+  <!-- Air flow lines -->
+  <path d="M 280 205 Q 270 240 260 270 Q 250 300 270 330" stroke="#a0c8e4" stroke-width="2" fill="none" stroke-dasharray="8,4" opacity="0.6"/>
+  <path d="M 340 205 Q 340 250 340 280 Q 340 310 350 340" stroke="#a0c8e4" stroke-width="2" fill="none" stroke-dasharray="8,4" opacity="0.5"/>
+  <path d="M 400 205 Q 410 240 420 270 Q 430 300 420 330" stroke="#a0c8e4" stroke-width="2" fill="none" stroke-dasharray="8,4" opacity="0.6"/>
+  <!-- Technician (simplified) -->
+  <!-- Ladder -->
+  <rect x="560" y="100" width="12" height="350" rx="4" fill="#8d6e63"/>
+  <rect x="620" y="100" width="12" height="350" rx="4" fill="#8d6e63"/>
+  <rect x="560" y="160" width="72" height="8" rx="4" fill="#795548"/>
+  <rect x="560" y="220" width="72" height="8" rx="4" fill="#795548"/>
+  <rect x="560" y="280" width="72" height="8" rx="4" fill="#795548"/>
+  <rect x="560" y="340" width="72" height="8" rx="4" fill="#795548"/>
+  <rect x="560" y="400" width="72" height="8" rx="4" fill="#795548"/>
+  <!-- Technician on ladder -->
+  <circle cx="590" cy="115" r="28" fill="#f0c27f"/>
+  <path d="M 562 115 Q 562 76 590 76 Q 618 76 618 115 Z" fill="#f9a825"/>
+  <rect x="555" y="108" width="70" height="10" rx="5" fill="#f9a825"/>
+  <rect x="562" y="143" width="56" height="80" rx="10" fill="#1565c0"/>
+  <rect x="536" y="155" width="30" height="18" rx="8" fill="#1565c0" transform="rotate(30 551 164)"/>
+  <rect x="618" y="148" width="30" height="18" rx="8" fill="#1565c0"/>
+  <!-- Tool in hand -->
+  <rect x="642" y="138" width="5" height="30" rx="2" fill="#9e9e9e"/>
+  <rect x="638" y="134" width="13" height="8" rx="2" fill="#f57c00"/>
+  <rect x="562" y="223" width="56" height="70" rx="8" fill="#1565c0"/>
+  <!-- JSantos logo on outfit -->
+  <text x="590" y="168" text-anchor="middle" font-family="Arial" font-size="9" fill="white" font-weight="700">JS</text>
+  <!-- Company badge -->
+  <rect x="30" y="480" width="220" height="60" rx="10" fill="#0b5f95" opacity="0.9"/>
+  <text x="140" y="507" text-anchor="middle" font-family="Arial" font-size="13" fill="white" font-weight="700">Instalação Profissional</text>
+  <text x="140" y="526" text-anchor="middle" font-family="Arial" font-size="11" fill="#a8d4f0">JSantos Climatização</text>
+</svg>

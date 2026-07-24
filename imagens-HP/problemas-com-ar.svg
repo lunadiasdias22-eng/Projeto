@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="roomBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8eff7"/>
+      <stop offset="100%" stop-color="#cddce9"/>
+    </linearGradient>
+    <linearGradient id="acBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f9fc"/>
+      <stop offset="100%" stop-color="#daeaf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#roomBg)"/>
+  <rect x="0" y="0" width="800" height="220" fill="#d4e4f0"/>
+  <!-- Wall AC unit -->
+  <rect x="240" y="50" width="320" height="145" rx="14" fill="url(#acBody)" stroke="#9ec4de" stroke-width="2.5"/>
+  <!-- Grille -->
+  <rect x="252" y="150" width="296" height="34" rx="6" fill="#cce0f0"/>
+  <line x1="260" y1="158" x2="266" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="280" y1="158" x2="275" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="300" y1="158" x2="296" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="320" y1="158" x2="317" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="340" y1="158" x2="338" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="360" y1="158" x2="360" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="380" y1="158" x2="382" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="400" y1="158" x2="403" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="420" y1="158" x2="424" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="440" y1="158" x2="445" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="460" y1="158" x2="466" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="480" y1="158" x2="487" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="500" y1="158" x2="508" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <line x1="520" y1="158" x2="528" y2="184" stroke="#aacae0" stroke-width="1.5"/>
+  <!-- Problem LED (RED) -->
+  <circle cx="520" cy="78" r="9" fill="#e53935" opacity="0.9"/>
+  <circle cx="520" cy="78" r="6" fill="#ff5252" opacity="0.8"/>
+  <!-- Warning icon on unit -->
+  <polygon points="380,80 400,118 360,118" fill="#ff9800" opacity="0.85"/>
+  <text x="380" y="112" text-anchor="middle" font-family="Arial" font-size="18" fill="white" font-weight="900">!</text>
+  <!-- Model text -->
+  <text x="430" y="135" text-anchor="middle" font-family="Arial" font-size="13" fill="#5a7a96" font-weight="600">JSantos AC — ERRO E02</text>
+  <!-- Error code box -->
+  <rect x="540" y="56" width="14" height="45" rx="4" fill="#ff9800" opacity="0.7"/>
+  <rect x="254" y="82" width="95" height="58" rx="8" fill="rgba(0,0,0,0.04)"/>
+  <text x="302" y="108" text-anchor="middle" font-family="Arial" font-size="10" fill="#6a8ea8">Temp. Interna</text>
+  <text x="302" y="128" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#e53935">42°C</text>
+  <!-- Alert bubbles -->
+  <rect x="80" y="120" width="130" height="50" rx="10" fill="#ffeb3b" stroke="#fbc02d" stroke-width="1.5"/>
+  <text x="145" y="141" text-anchor="middle" font-family="Arial" font-size="11" fill="#5d4037" font-weight="700">⚠ Sobreaquecimento</text>
+  <text x="145" y="159" text-anchor="middle" font-family="Arial" font-size="10" fill="#795548">Verificar compressor</text>
+  <!-- Curved arrow from bubble to unit -->
+  <path d="M 210 145 Q 230 145 240 140" stroke="#fbc02d" stroke-width="2" fill="none" stroke-dasharray="5,3"/>
+  <polygon points="238,135 245,140 238,145" fill="#fbc02d"/>
+  <!-- Alert bubble 2 -->
+  <rect x="590" y="200" width="145" height="50" rx="10" fill="#ffcdd2" stroke="#ef9a9a" stroke-width="1.5"/>
+  <text x="662" y="221" text-anchor="middle" font-family="Arial" font-size="11" fill="#b71c1c" font-weight="700">🔴 Filtros Entupidos</text>
+  <text x="662" y="239" text-anchor="middle" font-family="Arial" font-size="10" fill="#c62828">Limpeza urgente</text>
+  <!-- Water dripping from unit -->
+  <ellipse cx="280" cy="210" rx="7" ry="10" fill="#74b9e0" opacity="0.7"/>
+  <ellipse cx="310" cy="218" rx="6" ry="9" fill="#74b9e0" opacity="0.6"/>
+  <ellipse cx="340" cy="213" rx="5" ry="8" fill="#74b9e0" opacity="0.5"/>
+  <!-- Water puddle on floor -->
+  <ellipse cx="310" cy="420" rx="60" ry="14" fill="#90caf9" opacity="0.45"/>
+  <!-- Noise lines from unit -->
+  <path d="M 560 90 Q 580 80 590 90 Q 610 100 620 90" stroke="#e53935" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M 570 105 Q 595 92 610 105" stroke="#e53935" stroke-width="1.5" fill="none" opacity="0.35"/>
+  <!-- Floor -->
+  <rect x="0" y="460" width="800" height="100" fill="#b8a898"/>
+  <rect x="0" y="456" width="800" height="10" fill="#9e8878"/>
+  <!-- Badge -->
+  <rect x="30" y="480" width="260" height="60" rx="10" fill="#df2d2d" opacity="0.9"/>
+  <text x="160" y="507" text-anchor="middle" font-family="Arial" font-size="13" fill="white" font-weight="700">Diagnóstico e Reparação</text>
+  <text x="160" y="526" text-anchor="middle" font-family="Arial" font-size="11" fill="#ffcdd2">JSantos Climatização — 24h</text>
+</svg>
